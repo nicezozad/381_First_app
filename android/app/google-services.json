@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "752231987827",
+    "project_id": "is381-2025-yannapat",
+    "storage_bucket": "is381-2025-yannapat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752231987827:android:090c7cbf860b6a17a58806",
+        "android_client_info": {
+          "package_name": "com.example.first_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD07Dz8GzB7axiYLr8C0-PUdDI3joOPSnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
